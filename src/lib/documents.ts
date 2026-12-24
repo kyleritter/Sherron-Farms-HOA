@@ -26,6 +26,7 @@ export const HOA_DOCUMENT_NAMES: readonly string[] = HOA_DOCUMENTS.map(
 // scripts/upload_financial_pdfs.py. These aren't used as chat citation
 // targets, just direct downloads/views.
 export const FINANCIAL_DOCUMENTS = [
+  { name: "Financials - 2027 Proposed Budget.pdf", label: "2027 Proposed Budget" },
   { name: "Financials - 2026 Annual Budget.pdf", label: "2026 Annual Budget" },
   { name: "Financials - January 2026.pdf", label: "January 2026 Statement" },
   { name: "Financials - February 2026.pdf", label: "February 2026 Statement" },
@@ -48,6 +49,8 @@ export const FINANCIAL_DOCUMENT_NAMES: readonly string[] =
 // drives the most-recent-first sort; uploaded via
 // scripts/upload_minutes_pdfs.py.
 export const MINUTES_DOCUMENTS = [
+  { name: "Minutes - September 8, 2026.pdf", label: "September 8, 2026", date: "2026-09-08" },
+  { name: "Minutes - September 2, 2026 Town Hall.pdf", label: "September 2, 2026 (Town Hall)", date: "2026-09-02" },
   { name: "Minutes - August 6, 2026.pdf", label: "August 6, 2026", date: "2026-08-06" },
   { name: "Minutes - June 11, 2026.pdf", label: "June 11, 2026", date: "2026-06-11" },
   { name: "Minutes - May 14, 2026.pdf", label: "May 14, 2026", date: "2026-05-14" },

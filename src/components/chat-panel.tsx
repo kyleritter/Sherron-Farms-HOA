@@ -17,6 +17,8 @@ const CITATION_LABELS: Record<string, string> = {
   "Bylaws.pdf": "Bylaws",
   "ARC Guidelines.pdf": "ARC Guidelines",
   "Articles of Incorporation.pdf": "Articles of Incorporation",
+  "Minutes - September 8, 2026.pdf": "Minutes, September 8, 2026",
+  "Minutes - September 2, 2026 Town Hall.pdf": "Town Hall Minutes, September 2, 2026",
   "Minutes - August 6, 2026.pdf": "Minutes, August 6, 2026",
   "Minutes - June 11, 2026.pdf": "Minutes, June 11, 2026",
   "Minutes - May 14, 2026.pdf": "Minutes, May 14, 2026",

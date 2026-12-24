@@ -36,6 +36,8 @@ FILES = [
     ("May 14th Meeting Minutes.pdf", "Minutes - May 14, 2026.pdf"),
     ("6112026 Meeting Minutes.pdf", "Minutes - June 11, 2026.pdf"),
     ("Meeting Minutes August 6th.pdf", "Minutes - August 6, 2026.pdf"),
+    ("2026_09_02 Town Hall Q&A Discussion_Approved.pdf", "Minutes - September 2, 2026 Town Hall.pdf"),
+    ("2026_09_08 Minutes (Board Meeting)_Approved.pdf", "Minutes - September 8, 2026.pdf"),
 ]
 
 for src_name, dest_name in FILES:

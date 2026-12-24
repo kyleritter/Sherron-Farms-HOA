@@ -103,6 +103,16 @@ FILES = [
         "document_type": "Minutes",
     },
     {
+        "path": OUTPUT_DIR / "minutes_2026_09_02_town_hall.json",
+        "document_name": "Minutes - September 2, 2026 Town Hall.pdf",
+        "document_type": "Minutes",
+    },
+    {
+        "path": OUTPUT_DIR / "minutes_2026_09_08.json",
+        "document_name": "Minutes - September 8, 2026.pdf",
+        "document_type": "Minutes",
+    },
+    {
         "path": OUTPUT_DIR / "pool_rules_2026.json",
         "document_name": "Pool Rules - 2026.pdf",
         "document_type": "Pool Rules",

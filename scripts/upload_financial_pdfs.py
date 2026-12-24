@@ -44,6 +44,7 @@ FILES = [
     ("62026 Web.pdf", "Financials - June 2026.pdf"),
     ("72026 Web.pdf", "Financials - July 2026.pdf"),
     ("Budget 2026.pdf", "Financials - 2026 Annual Budget.pdf"),
+    ("Sherron Farms 2027 Budget Final.pdf", "Financials - 2027 Proposed Budget.pdf"),
 ]
 
 for src_name, dest_name in FILES:
