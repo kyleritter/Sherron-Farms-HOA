@@ -23,8 +23,8 @@ export const HOA_DOCUMENT_NAMES: readonly string[] = HOA_DOCUMENTS.map(
 // Financial documents (monthly statements + annual budget), shown in the
 // document repository at the bottom of the Financials page. Same
 // 'hoa-documents' Supabase Storage bucket, uploaded via
-// scripts/upload_financial_pdfs.py. These aren't used as chat citation
-// targets, just direct downloads/views.
+// scripts/upload_financial_pdfs.py. Direct downloads/views only, except
+// those also listed in CHAT_FINANCIAL_DOCUMENT_NAMES below.
 export const FINANCIAL_DOCUMENTS = [
   { name: "Financials - 2027 Proposed Budget.pdf", label: "2027 Proposed Budget" },
   { name: "Financials - 2026 Annual Budget.pdf", label: "2026 Annual Budget" },
@@ -42,6 +42,12 @@ export type FinancialDocumentName =
 
 export const FINANCIAL_DOCUMENT_NAMES: readonly string[] =
   FINANCIAL_DOCUMENTS.map((d) => d.name);
+
+// Financial documents whose text is also in hoa_document_chunks
+// (document_type "Financials"), so the chat can answer from and cite them.
+export const CHAT_FINANCIAL_DOCUMENT_NAMES: readonly FinancialDocumentName[] = [
+  "Financials - 2027 Proposed Budget.pdf",
+];
 
 // Meeting minutes, shown as "Recent Meeting Minutes" on /hoa-docs and
 // queryable by the AI chat (ingested into hoa_document_chunks via

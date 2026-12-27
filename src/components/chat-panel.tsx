@@ -6,6 +6,7 @@ import ReactMarkdown, { type Components, defaultUrlTransform } from "react-markd
 import remarkGfm from "remark-gfm";
 import {
   HOA_DOCUMENT_NAMES,
+  CHAT_FINANCIAL_DOCUMENT_NAMES,
   MINUTES_DOCUMENT_NAMES,
   openDocumentInNewTab,
 } from "@/lib/documents";
@@ -24,6 +25,7 @@ const CITATION_LABELS: Record<string, string> = {
   "Minutes - May 14, 2026.pdf": "Minutes, May 14, 2026",
   "Minutes - March 12, 2026.pdf": "Minutes, March 12, 2026",
   "Pool Rules - 2026.pdf": "2026 Pool Rules",
+  "Financials - 2027 Proposed Budget.pdf": "2027 Proposed Budget",
 };
 
 type Message = { role: "user" | "assistant"; content: string };
@@ -44,12 +46,17 @@ function TypingIndicator() {
 // document name and page number. Only recognizes documents we actually
 // have in storage; anything else (a hallucinated name, a malformed
 // marker) is left as-is rather than linkified.
-const CITABLE_DOCUMENT_NAMES = [...HOA_DOCUMENT_NAMES, ...MINUTES_DOCUMENT_NAMES];
+const CITABLE_DOCUMENT_NAMES = [
+  ...HOA_DOCUMENT_NAMES,
+  ...MINUTES_DOCUMENT_NAMES,
+  ...CHAT_FINANCIAL_DOCUMENT_NAMES,
+];
 const DOC_NAME_PATTERN = CITABLE_DOCUMENT_NAMES.map((n) =>
   n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
 ).join("|");
+// Accepts single brackets too: the model occasionally drops one pair.
 const CITATION_REGEX = new RegExp(
-  `\\[\\[cite:(${DOC_NAME_PATTERN}):(\\d+)\\]\\]`,
+  `\\[{1,2}cite:(${DOC_NAME_PATTERN}):(\\d+)\\]{1,2}`,
   "g"
 );
 
@@ -210,7 +217,7 @@ export default function ChatPanel() {
         <div className="mx-auto flex max-w-2xl flex-col gap-4">
           {messages.length === 0 && (
             <p className="text-sm text-neutral-500">
-              Ask about the CC&amp;Rs, Bylaws, ARC Guidelines, budget, or
+              Ask about the CC&amp;Rs, Bylaws, ARC Guidelines, 2027 budget, or
               meeting minutes — e.g. &ldquo;Are sheds allowed, and what size
               limit applies?&rdquo; Citations you can click will open the
               exact page in a new tab.
