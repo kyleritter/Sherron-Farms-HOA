@@ -25,7 +25,7 @@ const CITATION_LABELS: Record<string, string> = {
   "Minutes - May 14, 2026.pdf": "Minutes, May 14, 2026",
   "Minutes - March 12, 2026.pdf": "Minutes, March 12, 2026",
   "Pool Rules - 2026.pdf": "2026 Pool Rules",
-  "Financials - 2027 Proposed Budget.pdf": "2027 Proposed Budget",
+  "Financials - 2027 Annual Budget.pdf": "2027 Annual Budget",
 };
 
 type Message = { role: "user" | "assistant"; content: string };

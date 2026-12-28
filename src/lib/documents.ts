@@ -26,7 +26,7 @@ export const HOA_DOCUMENT_NAMES: readonly string[] = HOA_DOCUMENTS.map(
 // scripts/upload_financial_pdfs.py. Direct downloads/views only, except
 // those also listed in CHAT_FINANCIAL_DOCUMENT_NAMES below.
 export const FINANCIAL_DOCUMENTS = [
-  { name: "Financials - 2027 Proposed Budget.pdf", label: "2027 Proposed Budget" },
+  { name: "Financials - 2027 Annual Budget.pdf", label: "2027 Annual Budget" },
   { name: "Financials - 2026 Annual Budget.pdf", label: "2026 Annual Budget" },
   { name: "Financials - January 2026.pdf", label: "January 2026 Statement" },
   { name: "Financials - February 2026.pdf", label: "February 2026 Statement" },
@@ -46,7 +46,7 @@ export const FINANCIAL_DOCUMENT_NAMES: readonly string[] =
 // Financial documents whose text is also in hoa_document_chunks
 // (document_type "Financials"), so the chat can answer from and cite them.
 export const CHAT_FINANCIAL_DOCUMENT_NAMES: readonly FinancialDocumentName[] = [
-  "Financials - 2027 Proposed Budget.pdf",
+  "Financials - 2027 Annual Budget.pdf",
 ];
 
 // Meeting minutes, shown as "Recent Meeting Minutes" on /hoa-docs and
